@@ -34,7 +34,7 @@ const T = {
   },
 }
 type Key = keyof typeof T.ja
-let lang: Lang = (localStorage.getItem('ra-lang') as Lang) || 'ja'
+let lang: Lang = (localStorage.getItem('ra-lang') as Lang) || 'en'
 const $ = <E extends HTMLElement>(id: string) => document.getElementById(id) as E
 const t = (k: Key) => T[lang][k]
 const text = $<HTMLTextAreaElement>('text'), reader = $('reader'), playBtn = $('play')
